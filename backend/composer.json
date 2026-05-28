@@ -1,0 +1,26 @@
+{
+    "name": "lcb-tech/athletitrack-api",
+    "description": "AthletiTrack - Athlete Training Monitoring System API",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "vlucas/phpdotenv": "^5.5",
+        "phpmailer/phpmailer": "^6.8",
+        "firebase/php-jwt": "^6.11"
+    },
+    "autoload": {
+        "psr-4": {
+            "AthletiTrack\\": "src/"
+        }
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "php -r 'copy(\".env.example\", \".env\");'"
+        ]
+    },
+    "config": {
+        "audit": {
+            "block-insecure": false
+        }
+    }
+}
